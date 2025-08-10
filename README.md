@@ -101,3 +101,8 @@ This project serves as a basic introduction to gRPC. You can expand upon it by a
 
 - **Client libraries require manual work:**  
   Without a formal contract, writing and maintaining client libraries for REST APIs often requires human effort.
+
+
+  ## My Article
+    https://medium.com/@alexmarket/the-basics-of-grpc-aad728e63bab
+    
